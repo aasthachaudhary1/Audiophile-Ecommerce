@@ -1,0 +1,74 @@
+
+.navbar {
+  width: 100%;
+  background: #101010;
+  color: white;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.navbar-container {
+  max-width: 1500px;
+  margin: auto;
+  min-height: 150px;
+  padding: 0 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+.navbar-logo {
+  color: white;
+  text-decoration: none;
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+
+.navbar-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  transition: color 0.2s;
+}
+
+.navbar-links a:hover {
+  color: #d87d4a;
+}
+
+.cart-icon {
+  color: white;
+  font-size: 42px;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .navbar-container {
+    min-height: 110px;
+    padding: 0 20px;
+  }
+
+  .navbar-logo {
+    font-size: 32px;
+  }
+
+  .navbar-links {
+    gap: 12px;
+  }
+
+  .navbar-links a {
+    font-size: 13px;
+  }
+
+  .cart-icon {
+    font-size: 30px;
+  }
+}
