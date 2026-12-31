@@ -3,14 +3,14 @@
   width: 100%;
   background: #101010;
   color: white;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  border-bottom: 0.33px solid rgba(255, 255, 255, 0.15);
 }
 
 .navbar-container {
-  max-width: 1500px;
+  max-width: 500px;
   margin: auto;
-  min-height: 150px;
-  padding: 0 50px;
+  min-height: 50px;
+  padding: 0 16.67px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -20,23 +20,23 @@
 .navbar-logo {
   color: white;
   text-decoration: none;
-  font-size: 48px;
+  font-size: 16px;
   font-weight: 800;
-  letter-spacing: -1px;
+  letter-spacing: -0.33px;
 }
 
 .navbar-links {
   display: flex;
   align-items: center;
-  gap: 45px;
+  gap: 15px;
 }
 
 .navbar-links a {
   color: white;
   text-decoration: none;
-  font-size: 24px;
+  font-size: 8px;
   font-weight: 700;
-  letter-spacing: 2px;
+  letter-spacing: 0.67px;
   transition: color 0.2s;
 }
 
@@ -46,29 +46,29 @@
 
 .cart-icon {
   color: white;
-  font-size: 42px;
+  font-size: 14px;
   text-decoration: none;
 }
 
 @media (max-width: 768px) {
   .navbar-container {
-    min-height: 110px;
-    padding: 0 20px;
+    min-height: 36.67px;
+    padding: 0 6.67px;
   }
 
   .navbar-logo {
-    font-size: 32px;
+    font-size: 10.67px;
   }
 
   .navbar-links {
-    gap: 12px;
+    gap: 4px;
   }
 
   .navbar-links a {
-    font-size: 13px;
+    font-size: 4.33px;
   }
 
   .cart-icon {
-    font-size: 30px;
+    font-size: 10px;
   }
 }
