@@ -4,8 +4,6 @@
   overflow: hidden;
 }
 
-/* HERO SECTION - ORIGINAL DESIGN */
-
 .hero {
   position: relative;
   width: 100%;
@@ -76,7 +74,7 @@
   background: #fbaf85;
 }
 
-/* CATEGORY SECTION */
+
 
 .home-categories {
   width: 100%;
@@ -164,7 +162,7 @@
   letter-spacing: 0.67px;
 }
 
-/* NEW ARRIVALS */
+
 
 .featured-section {
   width: 100%;
@@ -182,7 +180,7 @@
   margin: 0 0 15px;
 }
 
-/* ABOUT SECTION */
+
 
 .home-about {
   width: 100%;
@@ -231,7 +229,7 @@
   transform: scale(1.04);
 }
 
-/* TABLET */
+
 
 @media (max-width: 1024px) {
   .hero {
@@ -285,8 +283,6 @@
     height: 120px;
   }
 }
-
-/* MOBILE */
 
 @media (max-width: 768px) {
   .hero {
@@ -377,7 +373,6 @@
   }
 }
 
-/* SMALL MOBILE */
 
 @media (max-width: 400px) {
   .hero-content h1 {

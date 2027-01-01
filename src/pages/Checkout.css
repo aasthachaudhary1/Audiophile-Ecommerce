@@ -1,5 +1,4 @@
 
-/* CHECKOUT PAGE */
 .checkout-page {
   width: 100%;
   max-width: 740px;
@@ -14,7 +13,6 @@
   margin-bottom: 30px;
 }
 
-/* CHECKOUT LAYOUT */
 .checkout-layout {
   display: grid;
   grid-template-columns: 1.5fr 1fr;
@@ -23,7 +21,7 @@
   width: 100%;
 }
 
-/* FORM AND SUMMARY */
+
 .checkout-form,
 .checkout-summary {
   background: #fff;
@@ -32,7 +30,7 @@
   box-sizing: border-box;
 }
 
-/* FORM SECTIONS */
+
 .checkout-form section {
   margin-bottom: 26.67px;
 }
@@ -45,7 +43,6 @@
   margin-bottom: 18.67px;
 }
 
-/* INPUT GROUPS */
 .form-group {
   display: flex;
   flex-direction: column;
@@ -74,7 +71,6 @@
   border-color: #d87d4a;
 }
 
-/* PLACE ORDER BUTTON */
 .place-order-button {
   width: 100%;
   padding: 13.33px;
@@ -91,12 +87,11 @@
   background: #fbaf85;
 }
 
-/* CHECKOUT SUMMARY */
 .checkout-summary {
   background: #f1f1f1;
 }
 
-/* SUMMARY PRODUCTS */
+
 .checkout-item {
   display: flex;
   align-items: center;
@@ -133,7 +128,7 @@
   font-size: 12.67px;
 }
 
-/* TOTAL */
+
 .checkout-total {
   display: flex;
   justify-content: space-between;
@@ -148,7 +143,7 @@
   color: #777;
 }
 
-/* SUCCESS AND EMPTY CART */
+
 .checkout-success,
 .checkout-empty {
   min-height: 60vh;
@@ -171,7 +166,6 @@
   font-size: 14.67px;
 }
 
-/* MOBILE */
 @media (max-width: 768px) {
   .checkout-page {
     margin: 13.33px auto;
@@ -268,7 +262,7 @@
   }
 }
 
-/* ALL VALIDATION ERROR MESSAGES - RED */
+
 
 .validation-error {
   color: #ff0000 !important;
