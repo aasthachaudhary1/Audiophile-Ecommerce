@@ -1,33 +1,41 @@
 # Audiophile – E-commerce Website
 
-A responsive e-commerce website for exploring and purchasing premium audio products, including headphones, speakers, and earphones.
+A modern, responsive e-commerce website for exploring premium audio products, including headphones, speakers, and earphones. Built with React and designed to provide a smooth shopping experience across desktop, tablet, and mobile devices.
 
 ## 🚀 Live Demo
 
-[View Live Website](ADD_YOUR_DEPLOYED_WEBSITE_URL)
+[**View Live Website**](https://audiophile-ecommerce-lyart.vercel.app/)
 
 ## 📸 Screenshots
 
-Add your project screenshots in the `screenshots` folder.
+### Home Page
+![Home Page](screenshots/audiophile-home.png)
 
-<!-- Replace these paths with your actual screenshot filenames -->
+### New Arrivals
+![New Arrivals - First Section](screenshots/audiophile-new-arrivals-1.png)
 
-![Home Page](screenshots/home.png)
+![New Arrivals - Second Section](screenshots/audiophile-new-arrivals-2.png)
 
-![Product Details](screenshots/product-details.png)
+### Product Details
+![Product Details](screenshots/audiophile-product.png)
 
-![Shopping Cart](screenshots/cart.png)
+### Shopping Cart
+![Shopping Cart](screenshots/audiophile-cart.png)
 
-![Checkout Page](screenshots/checkout.png)
+### Checkout
+![Checkout Page](screenshots/audiophile-checkout.png)
+
+### Order Confirmation
+![Order Confirmation](screenshots/audiophile-success.png)
 
 ## ✨ Features
 
 - Responsive design for desktop, tablet, and mobile.
 - Browse headphones, speakers, and earphones.
 - Individual product detail pages.
-- Add products to cart.
+- Add products to the shopping cart.
 - Increase and decrease product quantities.
-- Remove products from the shopping cart.
+- Remove products from the cart.
 - Automatic cart total calculation.
 - Checkout form with input validation.
 - Order confirmation screen.
@@ -42,13 +50,13 @@ Add your project screenshots in the `screenshots` folder.
 - **React Router** – Page navigation
 - **Context API** – Cart state management
 - **Vite** – Development and build tool
-- **LocalStorage** – Cart data persistence (if enabled in your implementation)
 
 ## 📂 Project Structure
 
 ```text
 audiophile/
 ├── public/
+├── screenshots/
 ├── src/
 │   ├── components/
 │   ├── context/
@@ -66,13 +74,13 @@ audiophile/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/aasthachaudhary1/Audiophile-Ecommerce.git
 ```
 
 2. Navigate to the project directory:
 
 ```bash
-cd audiophile
+cd Audiophile-Ecommerce
 ```
 
 3. Install dependencies:
@@ -91,7 +99,7 @@ npm run dev
 
 ## 📱 Responsive Design
 
-The website is designed to work across different screen sizes, including:
+Designed and tested for:
 
 - Desktop
 - Laptop
@@ -102,8 +110,8 @@ The website is designed to work across different screen sizes, including:
 
 **Aastha Chaudhary**
 
-GitHub: [aasthachaudhary1](https://github.com/aasthachaudhary1)
+- GitHub: [aasthachaudhary1](https://github.com/aasthachaudhary1)
+- Project Repository: [Audiophile-Ecommerce](https://github.com/aasthachaudhary1/Audiophile-Ecommerce)
+- Live Website: [Audiophile E-commerce](https://audiophile-ecommerce-lyart.vercel.app/)
 
 ---
-
-⭐ If you like this project, consider giving it a star!
